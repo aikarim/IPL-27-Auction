@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: ipl-auction-arena
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: DB_PATH
+        value: /tmp/arena.sqlite
+    # Persistent disks require a paid Render plan (plan: starter or higher).
+    # If you upgrade to plan: starter, change DB_PATH to /var/data/arena.sqlite and uncomment:
+    # disk:
+    #   name: arena-data
+    #   mountPath: /var/data
+    #   sizeGB: 1

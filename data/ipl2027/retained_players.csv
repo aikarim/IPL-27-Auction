@@ -1,0 +1,185 @@
+id,franchiseCode,fullName,rawName,isOverseas,isTraded,country,role,salaryLakhs
+ret-001,CSK,Akeal Hosein,Akeal Hosein,True,False,Overseas,BOWLER,200
+ret-002,CSK,Anshul Kamboj,Anshul Kamboj,False,False,India,BOWLER,340
+ret-003,CSK,Ayush Mhatre,Ayush Mhatre,False,False,India,BATTER,30
+ret-004,CSK,Dewald Brevis,Dewald Brevis,True,False,Overseas,BATTER,220
+ret-005,CSK,Gurjapneet Singh,Gurjapneet Singh,False,False,India,BOWLER,220
+ret-006,CSK,Jack Edwards,Jack Edwards (T),True,True,Overseas,ALL-ROUNDER,300
+ret-007,CSK,Jamie Overton,Jamie Overton,True,False,Overseas,ALL-ROUNDER,150
+ret-008,CSK,Kartik Sharma,Kartik Sharma,False,False,India,WICKETKEEPER,1420
+ret-009,CSK,Liam Livingstone,Liam Livingstone (T),True,True,Overseas,ALL-ROUNDER,600
+ret-010,CSK,Mukesh Choudhary,Mukesh Choudhary,False,False,India,BOWLER,30
+ret-011,CSK,Noor Ahmad,Noor Ahmad,True,False,Overseas,BOWLER,1000
+ret-012,CSK,Rahul Chahar,Rahul Chahar,False,False,India,BOWLER,520
+ret-013,CSK,Ramakrishna Ghosh,Ramakrishna Ghosh,False,False,India,ALL-ROUNDER,30
+ret-014,CSK,Ruturaj Gaikwad,Ruturaj Gaikwad,False,False,India,BATTER,1800
+ret-015,CSK,Sanju Samson,Sanju Samson,False,False,India,WICKETKEEPER,1800
+ret-016,CSK,Sarfaraz Khan,Sarfaraz Khan,False,False,India,BATTER,75
+ret-017,CSK,Shivam Dube,Shivam Dube,False,False,India,ALL-ROUNDER,1200
+ret-018,CSK,Shreyas Gopal,Shreyas Gopal,False,False,India,ALL-ROUNDER,30
+ret-019,CSK,Urvil Patel,Urvil Patel,False,False,India,WICKETKEEPER,30
+ret-020,DC,Ashutosh Sharma,Ashutosh Sharma,False,False,India,BATTER,380
+ret-021,DC,Auqib Dar,Auqib Dar,False,False,India,BOWLER,840
+ret-022,DC,Axar Patel,Axar Patel,False,False,India,ALL-ROUNDER,1650
+ret-023,DC,David Miller,David Miller,True,False,Overseas,BATTER,200
+ret-024,DC,KL Rahul,KL Rahul,False,False,India,WICKETKEEPER,1400
+ret-025,DC,Kyle Jamieson,Kyle Jamieson,True,False,Overseas,BOWLER,200
+ret-026,DC,Lungisani Ngidi,Lungisani Ngidi,True,False,Overseas,BOWLER,200
+ret-027,DC,Madhav Tiwari,Madhav Tiwari,False,False,India,ALL-ROUNDER,40
+ret-028,DC,Mukesh Kumar,Mukesh Kumar,False,False,India,BOWLER,800
+ret-029,DC,Prithvi Shaw,Prithvi Shaw,False,False,India,BATTER,75
+ret-030,DC,Rishabh Pant,Rishabh Pant (T),False,True,India,WICKETKEEPER,1500
+ret-031,DC,Sameer Rizvi,Sameer Rizvi,False,False,India,BATTER,95
+ret-032,DC,Tripurana Vijay,Tripurana Vijay,False,False,India,BATTER,30
+ret-033,DC,Tristan Stubbs,Tristan Stubbs,True,False,Overseas,WICKETKEEPER,1000
+ret-034,DC,Vipraj Nigam,Vipraj Nigam,False,False,India,ALL-ROUNDER,50
+ret-035,DC,Zeeshan Ansari,Zeeshan Ansari (T),False,True,India,BOWLER,40
+ret-036,GT,Anuj Rawat,Anuj Rawat,False,False,India,WICKETKEEPER,30
+ret-037,GT,Ashok Sharma,Ashok Sharma,False,False,India,BOWLER,90
+ret-038,GT,Glenn Phillips,Glenn Phillips,True,False,Overseas,ALL-ROUNDER,200
+ret-039,GT,Gurnoor Singh Brar,Gurnoor Singh Brar,False,False,India,BOWLER,130
+ret-040,GT,Harshal Patel,Harshal Patel (T),False,True,India,BOWLER,400
+ret-041,GT,Jason Holder,Jason Holder,True,False,Overseas,ALL-ROUNDER,700
+ret-042,GT,Jayant Yadav,Jayant Yadav,False,False,India,BOWLER,75
+ret-043,GT,Jos Buttler,Jos Buttler,True,False,Overseas,WICKETKEEPER,1575
+ret-044,GT,Kagiso Rabada,Kagiso Rabada,True,False,Overseas,BOWLER,1075
+ret-045,GT,Kumar Kushagra,Kumar Kushagra,False,False,India,WICKETKEEPER,65
+ret-046,GT,Manav Suthar,Manav Suthar,False,False,India,BOWLER,30
+ret-047,GT,Mohammad Siraj,Mohammad Siraj,False,False,India,BOWLER,1225
+ret-048,GT,Mohd. Arshad Khan,Mohd. Arshad Khan,False,False,India,ALL-ROUNDER,130
+ret-049,GT,Nishant Sindhu,Nishant Sindhu,False,False,India,ALL-ROUNDER,30
+ret-050,GT,Prasidh Krishna,Prasidh Krishna,False,False,India,BOWLER,950
+ret-051,GT,R. Sai Kishore,R. Sai Kishore,False,False,India,BOWLER,200
+ret-052,GT,Rahul Tewatia,Rahul Tewatia,False,False,India,ALL-ROUNDER,400
+ret-053,GT,Rashid Khan,Rashid Khan,True,False,Overseas,ALL-ROUNDER,1800
+ret-054,GT,Sai Sudharsan,Sai Sudharsan,False,False,India,BATTER,850
+ret-055,GT,Shubman Gill,Shubman Gill,False,False,India,BATTER,1650
+ret-056,GT,Tom Banton,Tom Banton,True,False,Overseas,WICKETKEEPER,200
+ret-057,GT,Washington Sundar,Washington Sundar,False,False,India,ALL-ROUNDER,320
+ret-058,KKR,Angkrish Raghuvanshi,Angkrish Raghuvanshi,False,False,India,BATTER,300
+ret-059,KKR,Anukul Roy,Anukul Roy,False,False,India,ALL-ROUNDER,40
+ret-060,KKR,Cameron Green,Cameron Green,True,False,Overseas,ALL-ROUNDER,2520
+ret-061,KKR,Finn Allen,Finn Allen,True,False,Overseas,WICKETKEEPER,200
+ret-062,KKR,Harshit Rana,Harshit Rana,False,False,India,BOWLER,400
+ret-063,KKR,Kartik Tyagi,Kartik Tyagi,False,False,India,BOWLER,30
+ret-064,KKR,Manish Pandey,Manish Pandey,False,False,India,BATTER,75
+ret-065,KKR,Prashant Solanki,Prashant Solanki,False,False,India,BOWLER,30
+ret-066,KKR,Ramandeep Singh,Ramandeep Singh,False,False,India,ALL-ROUNDER,400
+ret-067,KKR,Rinku Singh,Rinku Singh,False,False,India,BATTER,1300
+ret-068,KKR,Rovman Powell,Rovman Powell,True,False,Overseas,ALL-ROUNDER,150
+ret-069,KKR,Sarthak Ranjan,Sarthak Ranjan,False,False,India,BATTER,30
+ret-070,KKR,Saurabh Dubey,Saurabh Dubey,False,False,India,BOWLER,30
+ret-071,KKR,Sunil Narine,Sunil Narine,True,False,Overseas,ALL-ROUNDER,1200
+ret-072,KKR,Tim Seifert,Tim Seifert,True,False,Overseas,WICKETKEEPER,150
+ret-073,KKR,Vaibhav Arora,Vaibhav Arora,False,False,India,BOWLER,180
+ret-074,KKR,Varun Chakaravarthy,Varun Chakaravarthy,False,False,India,BOWLER,1200
+ret-075,LSG,Abdul Samad,Abdul Samad,False,False,India,ALL-ROUNDER,420
+ret-076,LSG,Aiden Markram,Aiden Markram,True,False,Overseas,ALL-ROUNDER,200
+ret-077,LSG,Akash Singh,Akash Singh,False,False,India,BOWLER,30
+ret-078,LSG,Akshat Raghuwanshi,Akshat Raghuwanshi,False,False,India,BATTER,220
+ret-079,LSG,Arjun Tendulkar,Arjun Tendulkar,False,False,India,ALL-ROUNDER,30
+ret-080,LSG,Arshin Kulkarni,Arshin Kulkarni,False,False,India,ALL-ROUNDER,30
+ret-081,LSG,Ayush Badoni,Ayush Badoni,False,False,India,BATTER,400
+ret-082,LSG,Digvesh Rathi,Digvesh Rathi,False,False,India,BOWLER,30
+ret-083,LSG,Josh Inglis,Josh Inglis,True,False,Overseas,WICKETKEEPER,860
+ret-084,LSG,Kuldeep Yadav,Kuldeep Yadav (T),False,True,India,BOWLER,1325
+ret-085,LSG,Mayank Yadav,Mayank Yadav,False,False,India,BOWLER,1100
+ret-086,LSG,Mitchell Marsh,Mitchell Marsh,True,False,Overseas,ALL-ROUNDER,340
+ret-087,LSG,Mohsin Khan,Mohsin Khan,False,False,India,BOWLER,400
+ret-088,LSG,Mukul Choudhary,Mukul Choudhary,False,False,India,WICKETKEEPER,260
+ret-089,LSG,Nicholas Pooran,Nicholas Pooran,True,False,Overseas,WICKETKEEPER,2100
+ret-090,LSG,Prince Yadav,Prince Yadav,False,False,India,BOWLER,30
+ret-091,LSG,Sam Curran,Sam Curran (T),True,True,Overseas,ALL-ROUNDER,240
+ret-092,LSG,Shahbaz Ahmed,Shahbaz Ahmed,False,False,India,ALL-ROUNDER,240
+ret-093,MI,Arshdeep Singh,Arshdeep Singh (T),False,True,India,BOWLER,1800
+ret-094,MI,Ashwani Kumar,Ashwani Kumar,False,False,India,BOWLER,30
+ret-095,MI,Corbin Bosch,Corbin Bosch,True,False,Overseas,ALL-ROUNDER,75
+ret-096,MI,Jasprit Bumrah,Jasprit Bumrah,False,False,India,BOWLER,1800
+ret-097,MI,Mitchell Santner,Mitchell Santner,True,False,Overseas,ALL-ROUNDER,200
+ret-098,MI,Naman Dhir,Naman Dhir,False,False,India,ALL-ROUNDER,525
+ret-099,MI,Quinton de Kock,Quinton de Kock,True,False,Overseas,WICKETKEEPER,100
+ret-100,MI,Raghu Sharma,Raghu Sharma,False,False,India,BOWLER,30
+ret-101,MI,Raj Angad Bawa,Raj Angad Bawa,False,False,India,ALL-ROUNDER,30
+ret-102,MI,Rohit Sharma,Rohit Sharma,False,False,India,BATTER,1630
+ret-103,MI,Ryan Rickelton,Ryan Rickelton,True,False,Overseas,WICKETKEEPER,100
+ret-104,MI,Shardul Thakur,Shardul Thakur,False,False,India,ALL-ROUNDER,200
+ret-105,MI,Sherfane Rutherford,Sherfane Rutherford,True,False,Overseas,ALL-ROUNDER,260
+ret-106,MI,Suryakumar Yadav,Suryakumar Yadav,False,False,India,BATTER,1635
+ret-107,MI,Tilak Varma,Tilak Varma,False,False,India,BATTER,800
+ret-108,MI,Will Jacks,Will Jacks,True,False,Overseas,ALL-ROUNDER,525
+ret-109,PBKS,Azmatullah Omarzai,Azmatullah Omarzai,True,False,Overseas,ALL-ROUNDER,240
+ret-110,PBKS,Ben Dwarshuis,Ben Dwarshuis,True,False,Overseas,BOWLER,440
+ret-111,PBKS,Cooper Connolly,Cooper Connolly,True,False,Overseas,ALL-ROUNDER,300
+ret-112,PBKS,Hardik Pandya,Hardik Pandya (T),False,True,India,ALL-ROUNDER,1800
+ret-113,PBKS,Harnoor Pannu,Harnoor Pannu,False,False,India,BATTER,30
+ret-114,PBKS,Harpreet Brar,Harpreet Brar,False,False,India,ALL-ROUNDER,150
+ret-115,PBKS,Marco Jansen,Marco Jansen,True,False,Overseas,ALL-ROUNDER,700
+ret-116,PBKS,Marcus Stoinis,Marcus Stoinis,True,False,Overseas,ALL-ROUNDER,1100
+ret-117,PBKS,Musheer Khan,Musheer Khan,False,False,India,ALL-ROUNDER,30
+ret-118,PBKS,Prabhsimran Singh,Prabhsimran Singh,False,False,India,WICKETKEEPER,400
+ret-119,PBKS,Priyansh Arya,Priyansh Arya,False,False,India,BATTER,380
+ret-120,PBKS,Shashank Singh,Shashank Singh,False,False,India,ALL-ROUNDER,550
+ret-121,PBKS,Shreyas Iyer,Shreyas Iyer,False,False,India,BATTER,2675
+ret-122,PBKS,Suryansh Shedge,Suryansh Shedge,False,False,India,ALL-ROUNDER,30
+ret-123,PBKS,Vishnu Vinod,Vishnu Vinod,False,False,India,WICKETKEEPER,95
+ret-124,PBKS,Vyshak Vijaykumar,Vyshak Vijaykumar,False,False,India,BOWLER,180
+ret-125,PBKS,Xavier Bartlett,Xavier Bartlett,True,False,Overseas,BOWLER,80
+ret-126,PBKS,Yash Thakur,Yash Thakur,False,False,India,BOWLER,160
+ret-127,PBKS,Yuzvendra Chahal,Yuzvendra Chahal,False,False,India,BOWLER,1800
+ret-128,RR,Aman Rao Perala,Aman Rao Perala,False,False,India,BATTER,30
+ret-129,RR,Brijesh Sharma,Brijesh Sharma,False,False,India,BOWLER,30
+ret-130,RR,Dasun Shanaka,Dasun Shanaka,True,False,Overseas,ALL-ROUNDER,200
+ret-131,RR,Dhruv Jurel,Dhruv Jurel,False,False,India,WICKETKEEPER,1400
+ret-132,RR,Donovan Ferreira,Donovan Ferreira,True,False,Overseas,WICKETKEEPER,100
+ret-133,RR,Jofra Archer,Jofra Archer,True,False,Overseas,BOWLER,1250
+ret-134,RR,Lhuan-dre Pretorius,Lhuan-dre Pretorius,True,False,Overseas,WICKETKEEPER,30
+ret-135,RR,Manimaran Siddharth,Manimaran Siddharth (T),False,True,India,BOWLER,75
+ret-136,RR,Mohammed Shami,Mohammed Shami (T),False,True,India,BOWLER,800
+ret-137,RR,Nandre Burger,Nandre Burger,True,False,Overseas,BOWLER,350
+ret-138,RR,Ravi Bishnoi,Ravi Bishnoi,False,False,India,BOWLER,720
+ret-139,RR,Ravindra Jadeja,Ravindra Jadeja,False,False,India,ALL-ROUNDER,1400
+ret-140,RR,Riyan Parag,Riyan Parag,False,False,India,ALL-ROUNDER,1400
+ret-141,RR,Sandeep Sharma,Sandeep Sharma,False,False,India,BOWLER,400
+ret-142,RR,Shubham Dubey,Shubham Dubey,False,False,India,BATTER,80
+ret-143,RR,Sushant Mishra,Sushant Mishra,False,False,India,BOWLER,90
+ret-144,RR,Vaibhav Sooryavanshi,Vaibhav Sooryavanshi,False,False,India,BATTER,110
+ret-145,RR,Yash Raj Punja,Yash Raj Punja,False,False,India,BOWLER,30
+ret-146,RR,Yashasvi Jaiswal,Yashasvi Jaiswal,False,False,India,BATTER,1800
+ret-147,RCB,Abhinandan Singh,Abhinandan Singh,False,False,India,BOWLER,30
+ret-148,RCB,Bhuvneshwar Kumar,Bhuvneshwar Kumar,False,False,India,BOWLER,1075
+ret-149,RCB,Devdutt Padikkal,Devdutt Padikkal,False,False,India,BATTER,200
+ret-150,RCB,Jacob Duffy,Jacob Duffy,True,False,Overseas,BOWLER,200
+ret-151,RCB,Jitesh Sharma,Jitesh Sharma,False,False,India,WICKETKEEPER,1100
+ret-152,RCB,Jordan Cox,Jordan Cox,True,False,Overseas,WICKETKEEPER,75
+ret-153,RCB,Josh Hazlewood,Josh Hazlewood,True,False,Overseas,BOWLER,1250
+ret-154,RCB,Kanishk Chouhan,Kanishk Chouhan,False,False,India,ALL-ROUNDER,30
+ret-155,RCB,Krunal Pandya,Krunal Pandya,False,False,India,ALL-ROUNDER,575
+ret-156,RCB,Nuwan Thushara,Nuwan Thushara,True,False,Overseas,BOWLER,160
+ret-157,RCB,Phil Salt,Phil Salt,True,False,Overseas,WICKETKEEPER,1150
+ret-158,RCB,Rajat Patidar,Rajat Patidar,False,False,India,BATTER,1100
+ret-159,RCB,Rasikh Dar,Rasikh Dar,False,False,India,BOWLER,600
+ret-160,RCB,Romario Shepherd,Romario Shepherd,True,False,Overseas,ALL-ROUNDER,150
+ret-161,RCB,Suyash Sharma,Suyash Sharma,False,False,India,BOWLER,260
+ret-162,RCB,Tim David,Tim David,True,False,Overseas,BATTER,300
+ret-163,RCB,Venkatesh Iyer,Venkatesh Iyer,False,False,India,ALL-ROUNDER,700
+ret-164,RCB,Vicky Ostwal,Vicky Ostwal,False,False,India,BOWLER,30
+ret-165,RCB,Virat Kohli,Virat Kohli,False,False,India,BATTER,2100
+ret-166,RCB,Yash Dayal,Yash Dayal,False,False,India,BOWLER,500
+ret-167,SRH,Abhishek Sharma,Abhishek Sharma,False,False,India,ALL-ROUNDER,1400
+ret-168,SRH,Aniket Verma,Aniket Verma,False,False,India,BATTER,30
+ret-169,SRH,Brydon Carse,Brydon Carse,True,False,Overseas,ALL-ROUNDER,100
+ret-170,SRH,Eshan Malinga,Eshan Malinga,True,False,Overseas,BOWLER,120
+ret-171,SRH,Harsh Dubey,Harsh Dubey,False,False,India,ALL-ROUNDER,30
+ret-172,SRH,Heinrich Klaasen,Heinrich Klaasen,True,False,Overseas,WICKETKEEPER,2300
+ret-173,SRH,Ishan Kishan,Ishan Kishan,False,False,India,WICKETKEEPER,1125
+ret-174,SRH,Khaleel Ahmed,Khaleel Ahmed (T),False,True,India,BOWLER,480
+ret-175,SRH,Krains Fuletra,Krains Fuletra,False,False,India,BOWLER,30
+ret-176,SRH,Nathan Ellis,Nathan Ellis (T),True,True,Overseas,BOWLER,200
+ret-177,SRH,Nitish Kumar Reddy,Nitish Kumar Reddy,False,False,India,ALL-ROUNDER,600
+ret-178,SRH,Pat Cummins,Pat Cummins,True,False,Overseas,ALL-ROUNDER,1800
+ret-179,SRH,Praful Hinge,Praful Hinge,False,False,India,BOWLER,30
+ret-180,SRH,Sakib Hussain,Sakib Hussain,False,False,India,BOWLER,30
+ret-181,SRH,Salil Arora,Salil Arora,False,False,India,WICKETKEEPER,150
+ret-182,SRH,Shivang Kumar,Shivang Kumar,False,False,India,BOWLER,30
+ret-183,SRH,Smaran Ravichandran,Smaran Ravichandran,False,False,India,BATTER,30
+ret-184,SRH,T. Natarajan,T. Natarajan (T),False,True,India,BOWLER,500

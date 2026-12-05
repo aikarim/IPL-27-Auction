@@ -1,0 +1,211 @@
+@import "tailwindcss";
+
+@layer base {
+  :root,
+  [data-theme='dark'] {
+    color-scheme: dark;
+    --bg-primary: #101010;
+    --bg-secondary: #1b1b1b;
+    --bg-elevated: #242424;
+    --text-primary: #f7f7f2;
+    --text-muted: #b3b3a8;
+    --border-color: #000000;
+    --border-accent: #ffe600;
+    --shadow-color: #000000;
+    --shadow-highlight: #ffe600;
+    --accent-yellow: #ffe600;
+    --accent-orange: #ff6b00;
+    --accent-red: #ff2e4c;
+    --accent-mint: #00f5a0;
+    --accent-cyan: #00d4ff;
+    --grid-line: rgba(255, 255, 255, 0.05);
+  }
+
+  [data-theme='light'] {
+    color-scheme: light;
+    --bg-primary: #f4f1e6;
+    --bg-secondary: #ffffff;
+    --bg-elevated: #eae5d3;
+    --text-primary: #101010;
+    --text-muted: #4a4a42;
+    --border-color: #101010;
+    --border-accent: #101010;
+    --shadow-color: #101010;
+    --shadow-highlight: #ff6b00;
+    --accent-yellow: #ffe600;
+    --accent-orange: #ff6b00;
+    --accent-red: #ff2e4c;
+    --accent-mint: #00c47d;
+    --accent-cyan: #0088cc;
+    --grid-line: rgba(16, 16, 16, 0.06);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  button {
+    color: inherit;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 3px solid var(--accent-yellow);
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: 'Chakra Petch', 'Anton', sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .font-poster {
+    font-family: 'Anton', 'Chakra Petch', sans-serif;
+    letter-spacing: 0.01em;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .bg-arena-grid {
+    background-color: var(--bg-primary);
+    background-image:
+      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 36px 36px;
+  }
+
+  .neo-card {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 3px solid var(--border-color);
+    box-shadow: 5px 5px 0px var(--shadow-color);
+  }
+
+  .neo-card-accent {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 3px solid var(--accent-yellow);
+    box-shadow: 5px 5px 0px var(--shadow-color);
+  }
+
+  .neo-card-sm {
+    background-color: var(--bg-elevated);
+    color: var(--text-primary);
+    border: 2px solid var(--border-color);
+    box-shadow: 3px 3px 0px var(--shadow-color);
+  }
+
+  .neo-btn {
+    border: 3px solid #000000;
+    box-shadow: 4px 4px 0px #000000;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    transition: transform 110ms ease, box-shadow 110ms ease, background-color 110ms ease;
+    cursor: pointer;
+  }
+
+  .neo-btn:hover:not(:disabled) {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px #000000;
+  }
+
+  .neo-btn:active:not(:disabled) {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px #000000;
+  }
+
+  .neo-btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+
+  .neo-input {
+    background-color: var(--bg-elevated);
+    color: var(--text-primary);
+    border: 2.5px solid var(--border-color);
+    box-shadow: 3px 3px 0px var(--shadow-color);
+    padding: 0.625rem 0.875rem;
+    font-weight: 600;
+  }
+
+  [data-theme='dark'] .neo-input {
+    border-color: #44443d;
+  }
+
+  [data-theme='dark'] .neo-card {
+    border-color: #2e2e29;
+  }
+
+  [data-theme='dark'] .neo-card-sm {
+    border-color: #363630;
+  }
+
+  .neo-badge {
+    border: 2px solid #000000;
+    box-shadow: 2px 2px 0px #000000;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 28s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+  .neo-btn {
+    transition: none;
+  }
+}
+
+/* Custom crisp scrollbars */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: #484840;
+  border: 2px solid var(--bg-primary);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-yellow);
+}

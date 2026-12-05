@@ -1,0 +1,236 @@
+[
+  {
+    "setNo": 1,
+    "setCode": "BA1",
+    "categoryName": "Capped Batters \u2014 Set 1",
+    "playerCount": 7
+  },
+  {
+    "setNo": 2,
+    "setCode": "AL1",
+    "categoryName": "Capped All-rounders \u2014 Set 1",
+    "playerCount": 8
+  },
+  {
+    "setNo": 3,
+    "setCode": "WK1",
+    "categoryName": "Capped Wicketkeepers \u2014 Set 1",
+    "playerCount": 4
+  },
+  {
+    "setNo": 4,
+    "setCode": "FA1",
+    "categoryName": "Capped Fast Bowlers \u2014 Set 1",
+    "playerCount": 8
+  },
+  {
+    "setNo": 5,
+    "setCode": "SP1",
+    "categoryName": "Capped Spinners \u2014 Set 1",
+    "playerCount": 4
+  },
+  {
+    "setNo": 6,
+    "setCode": "UBA1",
+    "categoryName": "Uncapped Batters \u2014 Set 1",
+    "playerCount": 8
+  },
+  {
+    "setNo": 7,
+    "setCode": "UAL1",
+    "categoryName": "Uncapped All-rounders \u2014 Set 1",
+    "playerCount": 8
+  },
+  {
+    "setNo": 8,
+    "setCode": "UWK1",
+    "categoryName": "Uncapped Wicketkeepers \u2014 Set 1",
+    "playerCount": 8
+  },
+  {
+    "setNo": 9,
+    "setCode": "UFA1",
+    "categoryName": "Uncapped Fast Bowlers \u2014 Set 1",
+    "playerCount": 8
+  },
+  {
+    "setNo": 10,
+    "setCode": "USP1",
+    "categoryName": "Uncapped Spinners \u2014 Set 1",
+    "playerCount": 8
+  },
+  {
+    "setNo": 11,
+    "setCode": "AL2",
+    "categoryName": "Capped All-rounders \u2014 Set 2",
+    "playerCount": 8
+  },
+  {
+    "setNo": 12,
+    "setCode": "FA2",
+    "categoryName": "Capped Fast Bowlers \u2014 Set 2",
+    "playerCount": 8
+  },
+  {
+    "setNo": 13,
+    "setCode": "UBA2",
+    "categoryName": "Uncapped Batters \u2014 Set 2",
+    "playerCount": 8
+  },
+  {
+    "setNo": 14,
+    "setCode": "UAL2",
+    "categoryName": "Uncapped All-rounders \u2014 Set 2",
+    "playerCount": 8
+  },
+  {
+    "setNo": 15,
+    "setCode": "UWK2",
+    "categoryName": "Uncapped Wicketkeepers \u2014 Set 2",
+    "playerCount": 8
+  },
+  {
+    "setNo": 16,
+    "setCode": "UFA2",
+    "categoryName": "Uncapped Fast Bowlers \u2014 Set 2",
+    "playerCount": 8
+  },
+  {
+    "setNo": 17,
+    "setCode": "USP2",
+    "categoryName": "Uncapped Spinners \u2014 Set 2",
+    "playerCount": 8
+  },
+  {
+    "setNo": 18,
+    "setCode": "AL3",
+    "categoryName": "Capped All-rounders \u2014 Set 3",
+    "playerCount": 6
+  },
+  {
+    "setNo": 19,
+    "setCode": "FA3",
+    "categoryName": "Capped Fast Bowlers \u2014 Set 3",
+    "playerCount": 8
+  },
+  {
+    "setNo": 20,
+    "setCode": "UBA3",
+    "categoryName": "Uncapped Batters \u2014 Set 3",
+    "playerCount": 8
+  },
+  {
+    "setNo": 21,
+    "setCode": "UAL3",
+    "categoryName": "Uncapped All-rounders \u2014 Set 3",
+    "playerCount": 8
+  },
+  {
+    "setNo": 22,
+    "setCode": "UWK3",
+    "categoryName": "Uncapped Wicketkeepers \u2014 Set 3",
+    "playerCount": 8
+  },
+  {
+    "setNo": 23,
+    "setCode": "UFA3",
+    "categoryName": "Uncapped Fast Bowlers \u2014 Set 3",
+    "playerCount": 8
+  },
+  {
+    "setNo": 24,
+    "setCode": "USP3",
+    "categoryName": "Uncapped Spinners \u2014 Set 3",
+    "playerCount": 8
+  },
+  {
+    "setNo": 25,
+    "setCode": "AL4",
+    "categoryName": "Capped All-rounders \u2014 Set 4",
+    "playerCount": 5
+  },
+  {
+    "setNo": 26,
+    "setCode": "FA4",
+    "categoryName": "Capped Fast Bowlers \u2014 Set 4",
+    "playerCount": 5
+  },
+  {
+    "setNo": 27,
+    "setCode": "UBA4",
+    "categoryName": "Uncapped Batters \u2014 Set 4",
+    "playerCount": 8
+  },
+  {
+    "setNo": 28,
+    "setCode": "UAL4",
+    "categoryName": "Uncapped All-rounders \u2014 Set 4",
+    "playerCount": 8
+  },
+  {
+    "setNo": 29,
+    "setCode": "UFA4",
+    "categoryName": "Uncapped Fast Bowlers \u2014 Set 4",
+    "playerCount": 8
+  },
+  {
+    "setNo": 30,
+    "setCode": "FA5",
+    "categoryName": "Capped Fast Bowlers \u2014 Set 5",
+    "playerCount": 5
+  },
+  {
+    "setNo": 31,
+    "setCode": "UBA5",
+    "categoryName": "Uncapped Batters \u2014 Set 5",
+    "playerCount": 5
+  },
+  {
+    "setNo": 32,
+    "setCode": "UAL5",
+    "categoryName": "Uncapped All-rounders \u2014 Set 5",
+    "playerCount": 8
+  },
+  {
+    "setNo": 33,
+    "setCode": "UFA5",
+    "categoryName": "Uncapped Fast Bowlers \u2014 Set 5",
+    "playerCount": 6
+  },
+  {
+    "setNo": 34,
+    "setCode": "UBA6",
+    "categoryName": "Uncapped Batters \u2014 Set 6",
+    "playerCount": 5
+  },
+  {
+    "setNo": 35,
+    "setCode": "UAL6",
+    "categoryName": "Uncapped All-rounders \u2014 Set 6",
+    "playerCount": 8
+  },
+  {
+    "setNo": 36,
+    "setCode": "UFA6",
+    "categoryName": "Uncapped Fast Bowlers \u2014 Set 6",
+    "playerCount": 6
+  },
+  {
+    "setNo": 37,
+    "setCode": "UAL7",
+    "categoryName": "Uncapped All-rounders \u2014 Set 7",
+    "playerCount": 8
+  },
+  {
+    "setNo": 38,
+    "setCode": "UAL8",
+    "categoryName": "Uncapped All-rounders \u2014 Set 8",
+    "playerCount": 8
+  },
+  {
+    "setNo": 39,
+    "setCode": "UAL9",
+    "categoryName": "Uncapped All-rounders \u2014 Set 9",
+    "playerCount": 8
+  }
+]

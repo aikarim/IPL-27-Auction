@@ -1,0 +1,283 @@
+id,srNo,setNo,setCode,firstName,surname,fullName,country,isOverseas,stateAssociation,dob,age,specialism,battingStyle,bowlingStyle,testCaps,odiCaps,t20Caps,iplCaps,ipl2026Team,ipl2026Matches,cuaStatus,basePriceLakhs
+auc-001,1,1,BA1,Bevon,Jacobs,Bevon Jacobs,New Zealand,True,,06/05/2002,24,BATTER,RHB,RIGHT ARM Medium Fast,,,16,0,,,Capped,200
+auc-002,2,1,BA1,Daryl,Mitchell,Daryl Mitchell,New Zealand,True,,20/05/1991,35,BATTER,RHB,RIGHT ARM Medium Fast,41,65,109,15,,,Capped,200
+auc-003,3,1,BA1,Jake,Fraser-McGurk,Jake Fraser-McGurk,Australia,True,,11/04/2002,24,BATTER,RHB,,,7,12,15,,,Capped,200
+auc-004,4,1,BA1,Karun,Nair,Karun Nair,India,False,KSCA,06/12/1991,35,BATTER,RHB,RIGHT ARM Off Spin,10,2,,86,DC,2,Capped,75
+auc-005,5,1,BA1,Pathum,Nissanka,Pathum Nissanka,Sri Lanka,True,,18/05/1998,28,BATTER,RHB,,19,82,97,10,DC,10,Capped,75
+auc-006,6,1,BA1,Shimron,Hetmyer,Shimron Hetmyer,West Indies,True,,26/12/1996,30,BATTER,LHB,,16,59,90,94,RR,8,Capped,200
+auc-007,7,1,BA1,Sineth,Jayawardena,Sineth Jayawardena,Sri Lanka,True,,25/12/2004,22,BATTER,LHB,RIGHT ARM Off Spin,,,4,,,,Capped,75
+auc-008,8,2,AL1,Ben,Stokes,Ben Stokes,England,True,,04/06/1991,35,ALL-ROUNDER,LHB,RIGHT ARM Medium Fast,122,114,43,45,,,Capped,200
+auc-009,9,2,AL1,Deepak,Hooda,Deepak Hooda,India,False,RCA,19/04/1995,31,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,10,21,125,,,Capped,75
+auc-010,10,2,AL1,Dian,Forrester,Dian Forrester,South Africa,True,,07/06/2000,26,ALL-ROUNDER,LHB,RIGHT ARM Medium Fast,,,5,0,CSK,0,Capped,75
+auc-011,11,2,AL1,Duan,Jansen,Duan Jansen,South Africa,True,,01/05/2000,26,ALL-ROUNDER,RHB,LEFT ARM Fast Medium,,4,4,1,,,Capped,100
+auc-012,12,2,AL1,Nathan,Smith,Nathan Smith,New Zealand,True,,15/07/1998,28,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,10,24,6,,,,Capped,100
+auc-013,13,2,AL1,Rachin,Ravindra,Rachin Ravindra,New Zealand,True,,18/11/1999,27,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,26,39,52,18,KKR,0,Capped,200
+auc-014,14,2,AL1,Shamar,Springer,Shamar Springer,West Indies,True,,26/11/1997,29,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,3,12,,,,Capped,75
+auc-015,15,2,AL1,Wanindu,Hasaranga,Wanindu Hasaranga,Sri Lanka,True,,29/07/1997,29,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,4,71,101,37,LSG,0,Capped,200
+auc-016,16,3,WK1,Connor,Esterhuizen,Connor Esterhuizen,South Africa,True,,31/05/2001,25,WICKETKEEPER,RHB,,,3,10,0,GT,0,Capped,75
+auc-017,17,3,WK1,Kusal,Mendis,Kusal Mendis,Sri Lanka,True,,02/02/1995,32,WICKETKEEPER,RHB,,77,164,112,1,,,Capped,100
+auc-018,18,3,WK1,Rahul,Tripathi,Rahul Tripathi,India,False,MACA,02/03/1991,36,WICKETKEEPER,RHB,,,,5,102,KKR,0,Capped,75
+auc-019,19,3,WK1,Shai,Hope,Shai Hope,West Indies,True,,10/11/1993,33,WICKETKEEPER,RHB,,49,158,75,9,,,Capped,200
+auc-020,20,4,FA1,Akash,Deep,Akash Deep,India,False,CAB,15/12/1996,30,BOWLER,RHB,RIGHT ARM Fast,12,,,14,KKR,0,Capped,100
+auc-021,21,4,FA1,Anrich,Nortje,Anrich Nortje,South Africa,True,,16/11/1993,33,BOWLER,RHB,RIGHT ARM Fast,22,22,47,49,LSG,1,Capped,200
+auc-022,22,4,FA1,Avesh,Khan,Avesh Khan,India,False,MPCA,13/12/1996,30,BOWLER,RHB,RIGHT ARM Fast,,8,25,83,LSG,7,Capped,200
+auc-023,23,4,FA1,Deepak,Chahar,Deepak Chahar,India,False,RCA,07/08/1992,34,BOWLER,RHB,RIGHT ARM Fast,,13,25,103,MI,8,Capped,200
+auc-024,24,4,FA1,Jaydev,Unadkat,Jaydev Unadkat,India,False,SCA,18/10/1991,35,BOWLER,RHB,LEFT ARM Fast Medium,4,8,10,116,SRH,4,Capped,100
+auc-025,25,4,FA1,Matheesha,Pathirana,Matheesha Pathirana,Sri Lanka,True,,18/12/2002,24,BOWLER,RHB,RIGHT ARM Fast,,12,28,33,KKR,1,Capped,200
+auc-026,26,4,FA1,Trent,Boult,Trent Boult,New Zealand,True,,22/07/1989,37,BOWLER,RHB,LEFT ARM Fast,78,114,61,125,MI,5,Capped,200
+auc-027,27,4,FA1,Tushar,Deshpande,Tushar Deshpande,India,False,MCA,15/05/1995,31,BOWLER,LHB,RIGHT ARM Fast,,,2,53,RR,7,Capped,100
+auc-028,28,5,SP1,Allah Mohammad,Ghazanfar,Allah Mohammad Ghazanfar,Afghanistan,True,,20/03/2006,21,BOWLER,RHB,RIGHT ARM Off Spin,1,24,5,11,MI,11,Capped,150
+auc-029,29,5,SP1,Arab,Gul,Arab Gul,Afghanistan,True,,01/09/2005,21,BOWLER,RHB,RIGHT ARM Leg Spin,,,2,,,,Capped,75
+auc-030,30,5,SP1,Maheesh,Theekshana,Maheesh Theekshana,Sri Lanka,True,,01/08/2000,26,BOWLER,RHB,RIGHT ARM Off Spin,2,62,89,38,,,Capped,100
+auc-031,31,5,SP1,Mujeeb,Ur Rahman,Mujeeb Ur Rahman,Afghanistan,True,,28/03/2001,26,BOWLER,RHB,RIGHT ARM Off Spin,1,75,70,20,,,Capped,200
+auc-032,32,6,UBA1,Himmat,Singh,Himmat Singh,India,False,DDCA,08/11/1996,30,BATTER,RHB,RIGHT ARM Off Spin,,,,9,LSG,6,Uncapped,30
+auc-033,33,6,UBA1,Mahipal,Lomror,Mahipal Lomror,India,False,RCA,16/11/1999,27,BATTER,LHB,LEFT ARM Slow Orthodox,,,,40,MI,0,Uncapped,40
+auc-034,34,6,UBA1,Nitish,Rana,Nitish Rana,India,False,DDCA,27/12/1993,33,BATTER,LHB,RIGHT ARM Off Spin,,,,129,DC,9,Uncapped,50
+auc-035,35,6,UBA1,Pukhraj,Mann,Pukhraj Mann,India,False,HPCA,07/06/2001,25,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-036,36,6,UBA1,Sahil,Parakh,Sahil Parakh,India,False,MACA,07/06/2007,19,BATTER,LHB,RIGHT ARM Off Spin,,,,4,DC,4,Uncapped,30
+auc-037,37,6,UBA1,Shahrukh,Khan,Shahrukh Khan,India,False,TNCA,27/05/1995,31,BATTER,RHB,RIGHT ARM Off Spin,,,,65,GT,9,Uncapped,30
+auc-038,38,6,UBA1,Uday,Saharan,Uday Saharan,India,False,PCA,08/09/2004,22,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-039,39,6,UBA1,Yash,Dhull,Yash Dhull,India,False,DDCA,11/11/2002,24,BATTER,RHB,RIGHT ARM Off Spin,,,,4,,,Uncapped,30
+auc-040,40,7,UAL1,Khilan,Patel,Khilan Patel,India,False,GUCA,26/11/2006,20,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30
+auc-041,41,7,UAL1,Krish,Bhagat,Krish Bhagat,India,False,PCA,06/11/2004,22,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,3,MI,3,Uncapped,30
+auc-042,42,7,UAL1,M Hemanth,Reddy,M Hemanth Reddy,India,False,ACA,28/10/2002,24,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-043,43,7,UAL1,Manvanth,Kumar,Manvanth Kumar,India,False,KSCA,11/01/2004,23,ALL-ROUNDER,LHB,RIGHT ARM Medium Fast,,,,0,,,Uncapped,30
+auc-044,44,7,UAL1,Nehal,Wadhera,Nehal Wadhera,India,False,HPCA,04/09/2000,26,ALL-ROUNDER,LHB,RIGHT ARM Leg Spin,,,,44,PBKS,8,Uncapped,30
+auc-045,45,7,UAL1,Prashant,Veer,Prashant Veer,India,False,UPCA,24/11/2005,21,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,6,CSK,6,Uncapped,30
+auc-046,46,7,UAL1,Sukhdeep Singh,Bajwa,Sukhdeep Singh Bajwa,India,False,PCA,11/11/2000,26,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30
+auc-047,47,7,UAL1,Vikalp,Tiwari,Vikalp Tiwari,India,False,CSCSCA,24/09/2009,17,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30
+auc-048,48,8,UWK1,Abishek,Porel,Abishek Porel,India,False,CAB,17/10/2002,24,WICKETKEEPER,LHB,RIGHT ARM Off Spin,,,,35,DC,4,Uncapped,40
+auc-049,49,8,UWK1,Bipin,Saurabh,Bipin Saurabh,India,False,BICA,20/11/1999,27,WICKETKEEPER,RHB,,,,,,,,Uncapped,30
+auc-050,50,8,UWK1,Mohammed,Azharuddeen,Mohammed Azharuddeen,India,False,KCA,22/03/1994,33,WICKETKEEPER,RHB,,,,,0,,,Uncapped,30
+auc-051,51,8,UWK1,Ravi,Singh,Ravi Singh,India,False,RSPB,25/05/2001,25,WICKETKEEPER,LHB,,,,,1,RR,1,Uncapped,30
+auc-052,52,8,UWK1,SDNV,Prasad,SDNV Prasad,India,False,ACA,01/11/2003,23,WICKETKEEPER,LHB,,,,,,,,Uncapped,30
+auc-053,53,8,UWK1,Siddharth,Joon,Siddharth Joon,India,False,DDCA,11/08/2006,20,WICKETKEEPER,LHB,,,,,,,,Uncapped,30
+auc-054,54,8,UWK1,Tejasvi,Dahiya,Tejasvi Dahiya,India,False,DDCA,18/04/2002,24,WICKETKEEPER,RHB,RIGHT ARM Off Spin,,,,2,KKR,2,Uncapped,30
+auc-055,55,8,UWK1,Yash,Dalal,Yash Dalal,India,False,HCA,20/07/2005,21,WICKETKEEPER,RHB,,,,,,,,Uncapped,30
+auc-056,56,9,UFA1,Abhilash,Shetty,Abhilash Shetty,India,False,KSCA,06/06/1998,28,BOWLER,LHB,LEFT ARM Fast,,,,,,,Uncapped,30
+auc-057,57,9,UFA1,Mohammed,Izhar,Mohammed Izhar,India,False,BICA,01/01/2004,23,BOWLER,RHB,LEFT ARM Fast,,,,,,,Uncapped,30
+auc-058,58,9,UFA1,Money,Grewal,Money Grewal,India,False,DDCA,04/10/2000,26,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-059,59,9,UFA1,Naman,Tiwari,Naman Tiwari,India,False,UPCA,08/11/2005,21,BOWLER,LHB,LEFT ARM Fast,,,,0,LSG,0,Uncapped,30
+auc-060,60,9,UFA1,Onkar,Tarmale,Onkar Tarmale,India,False,MCA,22/08/2002,24,BOWLER,RHB,RIGHT ARM Fast,,,,0,SRH,0,Uncapped,30
+auc-061,61,9,UFA1,Pratyush,Kumar,Pratyush Kumar,India,False,JSCA,10/09/2007,19,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-062,62,9,UFA1,Raj,Limbani,Raj Limbani,India,False,BCA,02/02/2005,22,BOWLER,LHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-063,63,9,UFA1,Satyanarayana,Raju,Satyanarayana Raju,India,False,ACA,10/07/1999,27,BOWLER,RHB,RIGHT ARM Medium Fast,,,,2,,,Uncapped,30
+auc-064,64,10,USP1,Badal,Rawat,Badal Rawat,India,False,CAP,10/01/2009,18,BOWLER,RHB,LEFT ARM Unorthodox,,,,,,,Uncapped,30
+auc-065,65,10,USP1,Bailapudi,Yeswanth,Bailapudi Yeswanth,India,False,ACA,19/03/2005,22,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-066,66,10,USP1,Gurdeep Singh,Sodhi,Gurdeep Singh Sodhi,India,False,VCA,23/11/2000,26,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-067,67,10,USP1,Kartik,Chadha,Kartik Chadha,India,False,PCA,08/01/2004,23,BOWLER,LHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-068,68,10,USP1,Kumar,Kartikeya,Kumar Kartikeya,India,False,MPCA,26/12/1997,29,BOWLER,RHB,LEFT ARM Slow Orthodox,,,,16,,,Uncapped,30
+auc-069,69,10,USP1,Mayank,Markande,Mayank Markande,India,False,PCA,11/11/1997,29,BOWLER,RHB,RIGHT ARM Leg Spin,,,,40,MI,3,Uncapped,30
+auc-070,70,10,USP1,Satvik,Deswal,Satvik Deswal,India,False,CAP,23/03/2007,20,BOWLER,RHB,LEFT ARM Unorthodox,,,,0,RCB,0,Uncapped,30
+auc-071,71,10,USP1,Shivam,Shukla,Shivam Shukla,India,False,MPCA,11/12/1995,31,BOWLER,RHB,RIGHT ARM Leg Spin,,,,0,,,Uncapped,30
+auc-072,72,11,AL2,Dan,Lawrence,Dan Lawrence,England,True,,12/07/1997,29,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,17,,,,,,Capped,200
+auc-073,73,11,AL2,James,Coles,James Coles,England,True,,02/04/2004,22,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,4,,,,Capped,75
+auc-074,74,11,AL2,Keemo,Paul,Keemo Paul,West Indies,True,,21/02/1998,29,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,3,33,26,8,,,Capped,150
+auc-075,75,11,AL2,Michael,Bracewell,Michael Bracewell,New Zealand,True,,14/02/1991,36,ALL-ROUNDER,LHB,RIGHT ARM Off Spin,10,50,52,5,,,Capped,200
+auc-076,76,11,AL2,Nikhil,Chaudhary,Nikhil Chaudhary,Australia,True,,04/05/1996,30,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,8,,,,Capped,100
+auc-077,77,11,AL2,Tom,Curran,Tom Curran,England,True,,12/03/1995,32,ALL-ROUNDER,RHB,RIGHT ARM Fast,2,28,30,13,,,Capped,200
+auc-078,78,11,AL2,Wiaan,Mulder,Wiaan Mulder,South Africa,True,,19/02/1998,29,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,29,30,15,1,,,Capped,200
+auc-079,79,11,AL2,Will,Sutherland,Will Sutherland,Australia,True,,27/10/1999,27,ALL-ROUNDER,RHB,RIGHT ARM Fast,,2,,,,,Capped,75
+auc-080,80,12,FA2,Kuldeep,Sen,Kuldeep Sen,India,False,MPCA,22/10/1996,30,BOWLER,RHB,RIGHT ARM Fast,,1,,12,RR,0,Capped,75
+auc-081,81,12,FA2,Mahli,Beardman,Mahli Beardman,Australia,True,,31/08/2005,21,BOWLER,RHB,RIGHT ARM Fast,,2,1,,,,Capped,200
+auc-082,82,12,FA2,Riley,Meredith,Riley Meredith,Australia,True,,21/06/1996,30,BOWLER,RHB,RIGHT ARM Fast,,4,11,18,,,Capped,150
+auc-083,83,12,FA2,Shamar,Joseph,Shamar Joseph,West Indies,True,,31/08/1999,27,BOWLER,LHB,RIGHT ARM Fast,17,10,30,1,,,Capped,75
+auc-084,84,12,FA2,Shivam,Mavi,Shivam Mavi,India,False,UPCA,26/11/1998,28,BOWLER,RHB,RIGHT ARM Fast Medium,,,6,32,SRH,0,Capped,75
+auc-085,85,12,FA2,Sonny,Baker,Sonny Baker,England,True,,13/03/2003,24,BOWLER,RHB,RIGHT ARM Fast,1,6,4,,,,Capped,200
+auc-086,86,12,FA2,Spencer,Johnson,Spencer Johnson,Australia,True,,16/12/1995,31,BOWLER,LHB,LEFT ARM Fast,,10,13,12,CSK,3,Capped,200
+auc-087,87,12,FA2,Umran,Malik,Umran Malik,India,False,JKCA,22/11/1999,27,BOWLER,RHB,RIGHT ARM Fast,,10,8,26,KKR,0,Capped,75
+auc-088,88,13,UBA2,Aaryavir,Sehwag,Aaryavir Sehwag,India,False,DDCA,19/10/2007,19,BATTER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-089,89,13,UBA2,Abhinav,Manohar,Abhinav Manohar,India,False,KSCA,16/09/1994,32,BATTER,RHB,RIGHT ARM Leg Spin,,,,27,,,Uncapped,30
+auc-090,90,13,UBA2,Ashwin,Hebbar,Ashwin Hebbar,India,False,ACA,15/11/1995,31,BATTER,RHB,RIGHT ARM Medium Fast,,,,0,,,Uncapped,30
+auc-091,91,13,UBA2,Atharva,Taide,Atharva Taide,India,False,VCA,26/04/2000,26,BATTER,LHB,LEFT ARM Slow Orthodox,,,,10,,,Uncapped,30
+auc-092,92,13,UBA2,Balasubramaniam,Sachin,Balasubramaniam Sachin,India,False,TNCA,30/08/2003,23,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-093,93,13,UBA2,Kodimela,Himateja,Kodimela Himateja,India,False,HYCA,06/09/2001,25,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-094,94,13,UBA2,Shikhar,Mohan,Shikhar Mohan,India,False,JSCA,18/05/2005,21,BATTER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30
+auc-095,95,13,UBA2,Vihaan,Malhotra,Vihaan Malhotra,India,False,PCA,01/01/2007,20,BATTER,LHB,RIGHT ARM Off Spin,,,,0,RCB,0,Uncapped,30
+auc-096,96,14,UAL2,Emanjot Singh,Chahal,Emanjot Singh Chahal,India,False,PCA,17/08/2004,22,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,,0,RR,0,Uncapped,30
+auc-097,97,14,UAL2,Karan,Lal,Karan Lal,India,False,CAB,19/10/2000,26,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-098,98,14,UAL2,Mangesh,Yadav,Mangesh Yadav,India,False,MPCA,10/10/2002,24,ALL-ROUNDER,LHB,LEFT ARM Fast,,,,0,RCB,0,Uncapped,30
+auc-099,99,14,UAL2,Md Kounain,Quraishi,Md Kounain Quraishi,India,False,JSCA,29/09/2002,24,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-100,100,14,UAL2,Nachiket,Bhute,Nachiket Bhute,India,False,VCA,01/11/1999,27,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-101,101,14,UAL2,Samant,Jakhar,Samant Jakhar,India,False,HCA,28/01/2004,23,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-102,102,14,UAL2,Sanvir,Singh,Sanvir Singh,India,False,PCA,12/10/1996,30,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,6,,,Uncapped,30
+auc-103,103,14,UAL2,Yudhvir,Singh,Yudhvir Singh,India,False,JKCA,13/09/1997,29,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,9,RR,0,Uncapped,30
+auc-104,104,15,UWK2,Andries,Gous,Andries Gous,USA,True,,24/11/1993,33,WICKETKEEPER,RHB,,,,,,,,Associate,50
+auc-105,105,15,UWK2,Aryan,Juyal,Aryan Juyal,India,False,UPCA,11/11/2001,25,WICKETKEEPER,RHB,,,,,0,,,Uncapped,30
+auc-106,106,15,UWK2,Harvansh,Pangalia,Harvansh Pangalia,India,False,SCA,03/11/2006,20,WICKETKEEPER,LHB,,,,,,,,Uncapped,30
+auc-107,107,15,UWK2,Harvik,Desai,Harvik Desai,India,False,SCA,04/10/1999,27,WICKETKEEPER,RHB,,,,,0,,,Uncapped,30
+auc-108,108,15,UWK2,Kunal,Chandela,Kunal Chandela,India,False,CAU,07/07/1994,32,WICKETKEEPER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-109,109,15,UWK2,Kunal Singh,Rathore,Kunal Singh Rathore,India,False,RCA,09/10/2002,24,WICKETKEEPER,LHB,,,,,1,,,Uncapped,30
+auc-110,110,15,UWK2,Robin,Minz,Robin Minz,India,False,JSCA,13/09/2002,24,WICKETKEEPER,LHB,,,,,4,MI,2,Uncapped,30
+auc-111,111,15,UWK2,Ruchit,Ahir,Ruchit Ahir,India,False,SCA,28/10/2000,26,WICKETKEEPER,RHB,,,,,0,MI,0,Uncapped,30
+auc-112,112,16,UFA2,Chetan,Sakariya,Chetan Sakariya,India,False,SCA,28/02/1998,29,BOWLER,LHB,LEFT ARM Medium Fast,,,,20,,,Uncapped,30
+auc-113,113,16,UFA2,Harsh,Raj,Harsh Raj,India,False,JSCA,09/11/2004,22,BOWLER,RHB,LEFT ARM Fast,,,,,,,Uncapped,30
+auc-114,114,16,UFA2,Ishant,Sharma,Ishant Sharma,India,False,DDCA,02/09/1988,38,BOWLER,RHB,RIGHT ARM Fast,,,,117,GT,0,Uncapped,50
+auc-115,115,16,UFA2,M,Nidheesh,M Nidheesh,India,False,KCA,05/09/1991,35,BOWLER,RHB,RIGHT ARM Fast,,,,0,,,Uncapped,30
+auc-116,116,16,UFA2,Rishabh,Rajput,Rishabh Rajput,India,False,UPCA,30/12/2004,22,BOWLER,LHB,LEFT ARM Fast,,,,,,,Uncapped,30
+auc-117,117,16,UFA2,Safvan,Patel,Safvan Patel,India,False,BCA,03/10/1998,28,BOWLER,RHB,LEFT ARM Medium Fast,,,,,,,Uncapped,30
+auc-118,118,16,UFA2,Simarjeet,Singh,Simarjeet Singh,India,False,DDCA,17/01/1998,29,BOWLER,RHB,RIGHT ARM Fast,,,,14,,,Uncapped,30
+auc-119,119,16,UFA2,Vivek,Shelar,Vivek Shelar,India,False,MACA,11/03/2000,27,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-120,120,17,USP2,Amit,Kumar,Amit Kumar,India,False,JSCA,02/11/2002,24,BOWLER,RHB,RIGHT ARM Leg Spin,,,,0,SRH,0,Uncapped,30
+auc-121,121,17,USP2,Jhathavedh,Subramanyan,Jhathavedh Subramanyan,India,False,TNCA,16/09/1999,27,BOWLER,RHB,RIGHT ARM Leg Spin,,,,0,,,Uncapped,30
+auc-122,122,17,USP2,Karthik B,Nair,Karthik B Nair,India,False,KCA,04/08/1996,30,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-123,123,17,USP2,Mohit,Rathee,Mohit Rathee,India,False,HCA,13/01/1999,28,BOWLER,RHB,RIGHT ARM Leg Spin,,,,1,,,Uncapped,30
+auc-124,124,17,USP2,Rahul,Bhutra,Rahul Bhutra,India,False,TNCA,30/03/2002,25,BOWLER,LHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-125,125,17,USP2,Rohan,Bhutra,Rohan Bhutra,India,False,TNCA,30/03/2002,25,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-126,126,17,USP2,Vignesh,Puthur,Vignesh Puthur,India,False,KCA,02/03/2001,26,BOWLER,RHB,LEFT ARM Unorthodox,,,,5,RR,0,Uncapped,30
+auc-127,127,17,USP2,Vishal,Nishad,Vishal Nishad,India,False,UPCA,01/04/2005,22,BOWLER,RHB,RIGHT ARM Leg Spin,,,,0,PBKS,0,Uncapped,30
+auc-128,128,18,AL3,Daniel,Sams,Daniel Sams,Australia,True,,27/10/1992,34,ALL-ROUNDER,RHB,LEFT ARM Fast,,,10,17,,,Capped,150
+auc-129,129,18,AL3,David,Wiese,David Wiese,South Africa,True,,18/05/1985,41,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,15,54,19,,,Capped,150
+auc-130,130,18,AL3,Matthew,Forde,Matthew Forde,West Indies,True,,29/04/2002,24,ALL-ROUNDER,RHB,RIGHT ARM Fast,,22,29,,,,Capped,125
+auc-131,131,18,AL3,Mohammad,Nabi,Mohammad Nabi,Afghanistan,True,,01/01/1985,42,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,3,181,155,24,,,Capped,100
+auc-132,132,18,AL3,Nqobani,Mokoena,Nqobani Mokoena,South Africa,True,,05/05/2006,20,ALL-ROUNDER,RHB,RIGHT ARM Fast,,3,6,,,,Capped,75
+auc-133,133,18,AL3,Roston,Chase,Roston Chase,West Indies,True,,22/03/1992,35,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,63,73,65,,,,Capped,75
+auc-134,134,19,FA3,Adam,Milne,Adam Milne,New Zealand,True,,13/04/1992,34,BOWLER,RHB,RIGHT ARM Fast,,50,60,11,RR,1,Capped,200
+auc-135,135,19,FA3,Blessing,Muzarabani,Blessing Muzarabani,Zimbabwe,True,,02/10/1996,30,BOWLER,RHB,RIGHT ARM Fast,21,65,100,2,KKR,2,Capped,75
+auc-136,136,19,FA3,Dilshan,Madushanka,Dilshan Madushanka,Sri Lanka,True,,18/09/2000,26,BOWLER,RHB,LEFT ARM Fast,2,36,22,1,SRH,1,Capped,75
+auc-137,137,19,FA3,Fazalhaq,Farooqi,Fazalhaq Farooqi,Afghanistan,True,,22/09/2000,26,BOWLER,RHB,LEFT ARM Fast Medium,,46,59,12,,,Capped,200
+auc-138,138,19,FA3,Gerald,Coetzee,Gerald Coetzee,South Africa,True,,02/10/2000,26,BOWLER,RHB,RIGHT ARM Fast,5,16,18,14,SRH,0,Capped,200
+auc-139,139,19,FA3,Ottneil,Baartman,Ottneil Baartman,South Africa,True,,18/03/1993,34,BOWLER,RHB,RIGHT ARM Fast Medium,,6,21,,,,Capped,100
+auc-140,140,19,FA3,Umesh,Yadav,Umesh Yadav,India,False,PCA,25/10/1987,39,BOWLER,RHB,RIGHT ARM Fast Medium,57,75,9,148,,,Capped,100
+auc-141,141,19,FA3,Will,O'Rourke,Will O'Rourke,New Zealand,True,,06/08/2001,25,BOWLER,RHB,RIGHT ARM Fast,14,20,7,3,,,Capped,200
+auc-142,142,20,UBA3,Ajay,Mandal,Ajay Mandal,India,False,CSCSCA,25/02/1996,31,BATTER,LHB,LEFT ARM Unorthodox,,,,0,DC,0,Uncapped,30
+auc-143,143,20,UBA3,Aman,Mokhade,Aman Mokhade,India,False,VCA,16/01/2001,26,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-144,144,20,UBA3,Ankit,Kumar,Ankit Kumar,India,False,HCA,01/11/1997,29,BATTER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-145,145,20,UBA3,Anmolpreet,Singh,Anmolpreet Singh,India,False,PCA,28/03/1998,29,BATTER,RHB,RIGHT ARM Off Spin,,,,9,,,Uncapped,30
+auc-146,146,20,UBA3,Jay,Jain,Jay Jain,India,False,MCA,31/01/2003,24,BATTER,LHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-147,147,20,UBA3,Manan,Vohra,Manan Vohra,India,False,UTCA,18/07/1993,33,BATTER,RHB,,,,,56,,,Uncapped,30
+auc-148,148,20,UBA3,Paul,Walter,Paul Walter,England,True,,28/05/1994,32,BATTER,LHB,LEFT ARM Medium Fast,,,,,,,Uncapped,50
+auc-149,149,20,UBA3,Rahul,Kumar,Rahul Kumar,India,False,PCA,01/05/2007,19,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-150,150,21,UAL3,Arjun,Rajput,Arjun Rajput,India,False,PCA,25/09/2007,19,ALL-ROUNDER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-151,151,21,UAL3,Ayush,Vartak,Ayush Vartak,India,False,MCA,29/10/2004,22,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-152,152,21,UAL3,Deepesh,Devendran,Deepesh Devendran,India,False,TNCA,04/01/2008,19,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-153,153,21,UAL3,Kartik,Yadav,Kartik Yadav,India,False,UPCA,11/11/2006,20,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30
+auc-154,154,21,UAL3,Mohit,Ulva,Mohit Ulva,India,False,SCA,30/12/2007,19,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-155,155,21,UAL3,R S,Ambrish,R S Ambrish,India,False,TNCA,28/05/2007,19,ALL-ROUNDER,LHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-156,156,21,UAL3,Tripuresh,Singh,Tripuresh Singh,India,False,MPCA,13/04/2002,24,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-157,157,21,UAL3,Varun,Bisht,Varun Bisht,India,False,VCA,05/01/2004,23,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-158,158,22,UWK3,Abhishek,Pathak,Abhishek Pathak,India,False,MPCA,17/02/1997,30,WICKETKEEPER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-159,159,22,UWK3,Aditya,Raval,Aditya Raval,India,False,GCA,16/02/2005,22,WICKETKEEPER,RHB,,,,,,,,Uncapped,30
+auc-160,160,22,UWK3,Ashish,Siwach,Ashish Siwach,India,False,HCA,22/12/2006,20,WICKETKEEPER,RHB,,,,,,,,Uncapped,30
+auc-161,161,22,UWK3,Athish,SR,Athish SR,India,False,TNCA,17/07/2004,22,WICKETKEEPER,LHB,,,,,,,,Uncapped,30
+auc-162,162,22,UWK3,Dinesh,Bana,Dinesh Bana,India,False,HCA,15/09/2004,22,WICKETKEEPER,RHB,,,,,,,,Uncapped,30
+auc-163,163,22,UWK3,Hardik,Tamore,Hardik Tamore,India,False,MCA,20/10/1997,29,WICKETKEEPER,RHB,,,,,,,,Uncapped,30
+auc-164,164,22,UWK3,Rituraj,Sharma,Rituraj Sharma,India,False,UPCA,27/11/2002,24,WICKETKEEPER,LHB,,,,,,,,Uncapped,30
+auc-165,165,22,UWK3,Tushar,Raheja,Tushar Raheja,India,False,TNCA,07/02/2001,26,WICKETKEEPER,LHB,,,,,,,,Uncapped,30
+auc-166,166,23,UFA3,Jakeem,Pollard,Jakeem Pollard,West Indies,True,,26/02/2008,19,BOWLER,LHB,LEFT ARM Fast,,,,,,,Uncapped,40
+auc-167,167,23,UFA3,KM,Asif,KM Asif,India,False,KCA,24/07/1993,33,BOWLER,RHB,RIGHT ARM Fast Medium,,,,7,,,Uncapped,30
+auc-168,168,23,UFA3,Kuldip,Yadav,Kuldip Yadav,India,False,CAM,15/10/1996,30,BOWLER,LHB,LEFT ARM Medium Fast,,,,3,CSK,0,Uncapped,30
+auc-169,169,23,UFA3,Navpreet,Singh,Navpreet Singh,India,False,PCA,18/03/2002,25,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-170,170,23,UFA3,Pranav,Ragavendra,Pranav Ragavendra,India,False,TNCA,25/02/2008,19,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-171,171,23,UFA3,Sahil,Bhaskar,Sahil Bhaskar,India,False,PCA,30/08/2004,22,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-172,172,23,UFA3,Sayan,Ghosh,Sayan Ghosh,India,False,CAB,16/09/1992,34,BOWLER,RHB,RIGHT ARM Fast Medium,,,,0,,,Uncapped,30
+auc-173,173,23,UFA3,Tom,Balkin,Tom Balkin,Australia,True,,08/01/2004,23,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-174,174,24,USP3,Aniket,Rahal,Aniket Rahal,India,False,CAU,30/12/2003,23,BOWLER,RHB,LEFT ARM Unorthodox,,,,,,,Uncapped,30
+auc-175,175,24,USP3,Jassinder,Singh,Jassinder Singh,India,False,PCA,14/12/1996,30,BOWLER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-176,176,24,USP3,Jikku,Bright,Jikku Bright,India,False,KCA,16/01/1997,30,BOWLER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-177,177,24,USP3,Jishan,Adil,Jishan Adil,India,False,CAP,02/09/2000,26,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-178,178,24,USP3,Khairullah,Nikmal,Khairullah Nikmal,Afghanistan,True,,20/03/2008,19,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-179,179,24,USP3,Mayur,Patel,Mayur Patel,India,False,MPCA,01/01/2002,25,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-180,180,24,USP3,Ramesh,Kumar,Ramesh Kumar,India,False,PCA,01/01/1999,28,BOWLER,LHB,LEFT ARM Slow Orthodox,,,,0,,,Uncapped,30
+auc-181,181,24,USP3,Tejpreet,Singh,Tejpreet Singh,India,False,PCA,11/08/2000,26,BOWLER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-182,182,25,AL4,Chris,Green,Chris Green,Australia,True,,01/10/1993,33,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,1,1,,,Capped,75
+auc-183,183,25,AL4,Dunith,Wellalage,Dunith Wellalage,Sri Lanka,True,,09/01/2003,24,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,1,41,19,,,,Capped,100
+auc-184,184,25,AL4,Eathan,Bosch,Eathan Bosch,South Africa,True,,27/04/1998,28,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,3,4,,,,Capped,75
+auc-185,185,25,AL4,Jason,Smith,Jason Smith,South Africa,True,,11/10/1994,32,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,6,11,,,,Capped,75
+auc-186,186,25,AL4,Zak,Foulkes,Zak Foulkes,New Zealand,True,,05/06/2002,24,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,6,9,22,0,CSK,0,Capped,100
+auc-187,187,26,FA4,Billy,Stanlake,Billy Stanlake,Australia,True,,04/11/1994,32,BOWLER,LHB,RIGHT ARM Fast,,9,20,6,,,Capped,125
+auc-188,188,26,FA4,Dushmantha,Chameera,Dushmantha Chameera,Sri Lanka,True,,11/01/1992,35,BOWLER,RHB,RIGHT ARM Fast,12,61,83,20,DC,1,Capped,100
+auc-189,189,26,FA4,Kwena,Maphaka,Kwena Maphaka,South Africa,True,,08/04/2006,20,BOWLER,LHB,LEFT ARM Fast,2,5,22,4,RR,0,Capped,75
+auc-190,190,26,FA4,Lizaad,Williams,Lizaad Williams,South Africa,True,,01/10/1993,33,BOWLER,LHB,RIGHT ARM Fast,2,10,20,2,,,Capped,75
+auc-191,191,26,FA4,Matthew,Fisher,Matthew Fisher,New Zealand,True,,10/11/1999,27,BOWLER,RHB,RIGHT ARM Fast Medium,1,7,3,,,,Capped,100
+auc-192,192,27,UBA4,Aarya,Desai,Aarya Desai,India,False,GUCA,03/04/2003,23,BATTER,LHB,RIGHT ARM Off Spin,,,,0,,,Uncapped,30
+auc-193,193,27,UBA4,Adarsh,Singh,Adarsh Singh,India,False,UPCA,03/12/2005,21,BATTER,RHB,,,,,,,,Uncapped,30
+auc-194,194,27,UBA4,Danish,Malewar,Danish Malewar,India,False,VCA,08/10/2003,23,BATTER,RHB,RIGHT ARM Leg Spin,,,,2,MI,2,Uncapped,30
+auc-195,195,27,UBA4,Parth,Choudhary,Parth Choudhary,India,False,MPCA,15/03/2005,22,BATTER,RHB,,,,,,,,Uncapped,30
+auc-196,196,27,UBA4,Rohan,Kunnummal,Rohan Kunnummal,India,False,KCA,10/05/1998,28,BATTER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-197,197,27,UBA4,Sachin,Yadav,Sachin Yadav,India,False,RCA,14/10/2004,22,BATTER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-198,198,27,UBA4,Salman,Nizar,Salman Nizar,India,False,KCA,30/06/1997,29,BATTER,LHB,,,,,,,,Uncapped,30
+auc-199,199,27,UBA4,Yajas,Sharma,Yajas Sharma,India,False,DDCA,21/08/2005,21,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-200,200,28,UAL4,Aman,Bhadoriya,Aman Bhadoriya,India,False,MPCA,15/10/2001,25,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30
+auc-201,201,28,UAL4,Arjun,Azad,Arjun Azad,India,False,UTCA,08/08/2001,25,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-202,202,28,UAL4,Aryaman,Singh,Aryaman Singh,India,False,HPCA,30/04/2002,24,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30
+auc-203,203,28,UAL4,Maxwell,Swaminathan,Maxwell Swaminathan,India,False,MCA,18/01/1999,28,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-204,204,28,UAL4,Pugazhendi,Akash,Pugazhendi Akash,India,False,CAP,28/11/2003,23,ALL-ROUNDER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-205,205,28,UAL4,Ritik,Tada,Ritik Tada,India,False,MPCA,10/10/2002,24,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-206,206,28,UAL4,Sunny,Sandhu,Sunny Sandhu,India,False,TNCA,15/10/2003,23,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-207,207,28,UAL4,Yash,Kadam,Yash Kadam,India,False,VCA,29/12/1999,27,ALL-ROUNDER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-208,208,29,UFA4,Anshuman,Hooda,Anshuman Hooda,India,False,DDCA,04/01/2001,26,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-209,209,29,UFA4,Arbind,Rai,Arbind Rai,India,False,KSCA,26/10/2001,25,BOWLER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-210,210,29,UFA4,Atif,Mushtaq,Atif Mushtaq,India,False,JKCA,20/03/2003,24,BOWLER,LHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-211,211,29,UFA4,Ishant,Bhardwaj,Ishant Bhardwaj,India,False,HCA,13/10/2003,23,BOWLER,RHB,LEFT ARM Fast,,,,,,,Uncapped,30
+auc-212,212,29,UFA4,JJ,Basson,JJ Basson,South Africa,True,,07/04/2008,18,BOWLER,LHB,LEFT ARM Fast,,,,,,,Uncapped,30
+auc-213,213,29,UFA4,Rakshan,Readdi,Rakshan Readdi,India,False,HYCA,29/09/2000,26,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-214,214,29,UFA4,Vidwath,Kaverappa,Vidwath Kaverappa,India,False,KSCA,25/02/1999,28,BOWLER,RHB,RIGHT ARM Fast Medium,,,,1,,,Uncapped,30
+auc-215,215,29,UFA4,Vijay,Kumar,Vijay Kumar,India,False,UPCA,24/12/2005,21,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-216,216,30,FA5,Blair,Tickner,Blair Tickner,New Zealand,True,,13/10/1993,33,BOWLER,RHB,RIGHT ARM Fast Medium,6,21,19,,,,Capped,100
+auc-217,217,30,FA5,Jayden,Seales,Jayden Seales,West Indies,True,,10/09/2001,25,BOWLER,LHB,RIGHT ARM Fast Medium,32,36,9,,,,Capped,150
+auc-218,218,30,FA5,Matthew,Potts,Matthew Potts,England,True,,29/10/1998,28,BOWLER,RHB,RIGHT ARM Fast Medium,11,11,1,,,,Capped,75
+auc-219,219,30,FA5,Reece,Topley,Reece Topley,England,True,,21/02/1994,33,BOWLER,RHB,LEFT ARM Fast,,30,35,6,,,Capped,75
+auc-220,220,30,FA5,Richard,Gleeson,Richard Gleeson,England,True,,02/12/1987,39,BOWLER,RHB,RIGHT ARM Fast,,,6,3,RCB,0,Capped,150
+auc-221,221,31,UBA5,Anirudh,Singh,Anirudh Singh,India,False,RCA,15/10/2002,24,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-222,222,31,UBA5,Anmol,Sharma,Anmol Sharma,India,False,DDCA,10/12/2000,26,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-223,223,31,UBA5,Matthew,de Villiers,Matthew de Villiers,South Africa,True,,21/11/2000,26,BATTER,RHB,,,,,,,,Uncapped,30
+auc-224,224,31,UBA5,Musaif,Ajaz,Musaif Ajaz,India,False,JKCA,03/08/2002,24,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-225,225,31,UBA5,Rahul Raj,Namala,Rahul Raj Namala,India,False,CAU,10/05/2000,26,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-226,226,32,UAL5,Atharva,Ankolekar,Atharva Ankolekar,India,False,MCA,26/09/2000,26,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,0,MI,0,Uncapped,30
+auc-227,227,32,UAL5,Daksh,Kamra,Daksh Kamra,India,False,HCA,09/01/2003,24,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,,0,KKR,0,Uncapped,30
+auc-228,228,32,UAL5,Dev,Lakra,Dev Lakra,India,False,DDCA,27/01/2003,24,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-229,229,32,UAL5,Eden Apple,Tom,Eden Apple Tom,India,False,KCA,02/07/2005,21,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-230,230,32,UAL5,Jordan,Thompson,Jordan Thompson,England,True,,09/10/1996,30,ALL-ROUNDER,LHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,50
+auc-231,231,32,UAL5,Madhav Singh,Pathania,Madhav Singh Pathania,India,False,PCA,02/10/2000,26,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30
+auc-232,232,32,UAL5,Sairaj,Patil,Sairaj Patil,India,False,MCA,31/10/1996,30,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-233,233,32,UAL5,Swapnil,Singh,Swapnil Singh,India,False,TNCA,22/01/1991,36,ALL-ROUNDER,RHB,LEFT ARM Slow Orthodox,,,,14,RCB,0,Uncapped,30
+auc-234,234,33,UFA5,Divansh,Rawat,Divansh Rawat,India,False,DDCA,18/09/2005,21,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,50
+auc-235,235,33,UFA5,Ganesh,Suthar,Ganesh Suthar,India,False,HCA,24/10/2003,23,BOWLER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30
+auc-236,236,33,UFA5,Jitender,Rana,Jitender Rana,India,False,HPCA,29/05/1998,28,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-237,237,33,UFA5,Lalit,Yadav,Lalit Yadav,India,False,OCA,17/12/1995,31,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-238,238,33,UFA5,Manit,Jasrotia,Manit Jasrotia,India,False,JKCA,19/11/2003,23,BOWLER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30
+auc-239,239,33,UFA5,Parush,Mandal,Parush Mandal,India,False,MPCA,24/08/2003,23,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-240,240,34,UBA6,Dheeraj,Kumar,Dheeraj Kumar,India,False,ACA,04/09/1999,27,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-241,241,34,UBA6,S Sooraj,Varma,S Sooraj Varma,India,False,ACA,24/11/2002,24,BATTER,RHB,,,,,,,,Uncapped,30
+auc-242,242,34,UBA6,Shubham,Khajuria,Shubham Khajuria,India,False,JKCA,13/09/1995,31,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-243,243,34,UBA6,Sumeir,Zaveri,Sumeir Zaveri,India,False,MCA,09/11/2002,24,BATTER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-244,244,34,UBA6,Yash,Bhatia,Yash Bhatia,India,False,DDCA,09/01/2005,22,BATTER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-245,245,35,UAL6,Aman,Khan,Aman Khan,India,False,CAP,23/11/1996,30,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,12,CSK,0,Uncapped,30
+auc-246,246,35,UAL6,Atit,Sheth,Atit Sheth,India,False,BCA,03/02/1996,31,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-247,247,35,UAL6,Chiragvir,Dhindsa,Chiragvir Dhindsa,India,False,UTCA,30/01/2001,26,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-248,248,35,UAL6,Hrithik,Shokeen,Hrithik Shokeen,India,False,DDCA,14/08/2000,26,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,13,,,Uncapped,30
+auc-249,249,35,UAL6,Mayank,Rawat,Mayank Rawat,India,False,DDCA,04/12/1999,27,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,1,MI,1,Uncapped,30
+auc-250,250,35,UAL6,Praveen,Dubey,Praveen Dubey,India,False,KSCA,01/07/1993,33,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,,5,PBKS,0,Uncapped,30
+auc-251,251,35,UAL6,Tanush,Kotian,Tanush Kotian,India,False,MCA,16/10/1998,28,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,1,,,Uncapped,30
+auc-252,252,35,UAL6,Yuvraj,Chaudhary,Yuvraj Chaudhary,India,False,CAU,06/10/2001,25,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,0,,,Uncapped,30
+auc-253,253,36,UFA6,Ajay,Yadav,Ajay Yadav,India,False,DDCA,09/09/2000,26,BOWLER,LHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-254,254,36,UFA6,Gideon,Peters,Gideon Peters,South Africa,True,,06/08/1999,27,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-255,255,36,UFA6,Harsh,Tanna,Harsh Tanna,India,False,MCA,09/11/1998,28,BOWLER,LHB,LEFT ARM Fast,,,,,,,Uncapped,30
+auc-256,256,36,UFA6,Irfan,Umair,Irfan Umair,India,False,MCA,27/07/1996,30,BOWLER,LHB,LEFT ARM Medium Fast,,,,,,,Uncapped,30
+auc-257,257,36,UFA6,Sayed Irfan,Aftab,Sayed Irfan Aftab,India,False,CAB,20/11/2003,23,BOWLER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-258,258,36,UFA6,Sunil,Kumar,Sunil Kumar,India,False,JKCA,11/03/1997,30,BOWLER,RHB,LEFT ARM Medium Fast,,,,,,,Uncapped,30
+auc-259,259,37,UAL7,Divyansh,Joshi,Divyansh Joshi,India,False,UPCA,24/09/2001,25,ALL-ROUNDER,RHB,RIGHT ARM Fast Medium,,,,,,,Uncapped,30
+auc-260,260,37,UAL7,Kartik,Siddhu,Kartik Siddhu,India,False,UPCA,24/09/2005,21,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-261,261,37,UAL7,R,Rajkumar,R Rajkumar,India,False,TNCA,21/09/1993,33,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-262,262,37,UAL7,Rajandeep,Singh,Rajandeep Singh,India,False,JSCA,05/09/2002,24,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-263,263,37,UAL7,Sammar,Gajjar,Sammar Gajjar,India,False,SCA,14/08/2003,23,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30
+auc-264,264,37,UAL7,Shubhang,Hegde,Shubhang Hegde,India,False,KSCA,30/03/2001,26,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30
+auc-265,265,37,UAL7,Vanshaj,Sharma,Vanshaj Sharma,India,False,JKCA,11/08/2003,23,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30
+auc-266,266,37,UAL7,Yash,Dabas,Yash Dabas,India,False,DDCA,08/12/2004,22,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-267,267,38,UAL8,Amshi,de Silva,Amshi de Silva,USA,True,,11/11/2001,25,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,,,,Associate,40
+auc-268,268,38,UAL8,Aryan,Pandey,Aryan Pandey,India,False,MPCA,23/01/2004,23,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-269,269,38,UAL8,Ashwanth,Valthapa,Ashwanth Valthapa,India,False,TNCA,16/06/2001,25,ALL-ROUNDER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-270,270,38,UAL8,Harsh,Tyagi,Harsh Tyagi,India,False,DDCA,23/12/1999,27,ALL-ROUNDER,LHB,LEFT ARM Slow Orthodox,,,,,,,Uncapped,30
+auc-271,271,38,UAL8,Luckyraj,Vaghela,Luckyraj Vaghela,India,False,SCA,14/04/2002,24,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-272,272,38,UAL8,Mopada,Ravikiran,Mopada Ravikiran,India,False,ACA,20/07/2002,24,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-273,273,38,UAL8,Rohit,Kumar,Rohit Kumar,India,False,CAB,19/11/2001,25,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30
+auc-274,274,38,UAL8,Yash,Rathod,Yash Rathod,India,False,VCA,16/05/2000,26,ALL-ROUNDER,LHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-275,275,39,UAL9,Ankit,Dabas,Ankit Dabas,India,False,DDCA,14/11/1992,34,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-276,276,39,UAL9,Irfan,ul-Haq,Irfan ul-Haq,India,False,CAP,08/04/1996,30,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-277,277,39,UAL9,Jitender,Pal,Jitender Pal,India,False,CAU,20/12/1999,27,ALL-ROUNDER,RHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-278,278,39,UAL9,Jonty,Sidhu,Jonty Sidhu,India,False,DDCA,09/12/1997,29,ALL-ROUNDER,LHB,RIGHT ARM Off Spin,,,,,,,Uncapped,30
+auc-279,279,39,UAL9,Pavan,Shankar,Pavan Shankar,India,False,CAP,27/12/1998,28,ALL-ROUNDER,RHB,RIGHT ARM Leg Spin,,,,,,,Uncapped,30
+auc-280,280,39,UAL9,Rohan,Rana,Rohan Rana,India,False,DDCA,12/01/2002,25,ALL-ROUNDER,RHB,RIGHT ARM Medium Fast,,,,,,,Uncapped,30
+auc-281,281,39,UAL9,Siddhant,Bansal,Siddhant Bansal,India,False,DDCA,15/03/1999,28,ALL-ROUNDER,RHB,LEFT ARM Unorthodox,,,,,,,Uncapped,30
+auc-282,282,39,UAL9,Sumit,Sharma,Sumit Sharma,India,False,PCA,09/07/2000,26,ALL-ROUNDER,RHB,RIGHT ARM Fast,,,,,,,Uncapped,30

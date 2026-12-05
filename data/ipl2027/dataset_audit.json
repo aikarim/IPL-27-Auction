@@ -1,0 +1,108 @@
+{
+  "auctionSourceFile": "TATA_IPL_2027_Auction_List_3rd_December.pdf",
+  "retainedSourceFile": "TATA_IPL_2027_-_Retained_Player_List.pdf",
+  "auctionPlayerCount": 282,
+  "slotCount": 39,
+  "retainedPlayerCount": 184,
+  "impliedRetainedSalaryCapLakhs": 13000,
+  "duplicateAuctionNames": [],
+  "duplicateRetainedNames": [],
+  "crossListOverlap": [],
+  "notes": [
+    "TATA_IPL_2027_-_Retained_Player_List.pdf specifies an implied salary cap of 13,000 Lakhs (\u20b9130.00 Cr) per franchise, including Retention Deduction for CSK (200L), DC (550L), and KKR (600L).",
+    "All 184 retained player roles (BATTER, WICKETKEEPER, ALL-ROUNDER, BOWLER) are mapped from the verified squad role classification; overseas origin uses '*' from the PDF ('Overseas'/'India').",
+    "TATA_IPL_2027_Auction_List_3rd_December.pdf includes 2 Associate players (Andries Gous, Amshi de Silva) and 33 players with blank bowling style."
+  ],
+  "teamSummaries": {
+    "CSK": {
+      "franchiseCode": "CSK",
+      "retainedCount": 19,
+      "overseasCount": 6,
+      "totalSpentLakhs": 9995,
+      "retentionDeductionLakhs": 200,
+      "salaryCapAvailableLakhs": 2805,
+      "impliedSalaryCapLakhs": 13000
+    },
+    "DC": {
+      "franchiseCode": "DC",
+      "retainedCount": 16,
+      "overseasCount": 4,
+      "totalSpentLakhs": 8500,
+      "retentionDeductionLakhs": 550,
+      "salaryCapAvailableLakhs": 3950,
+      "impliedSalaryCapLakhs": 13000
+    },
+    "GT": {
+      "franchiseCode": "GT",
+      "retainedCount": 22,
+      "overseasCount": 6,
+      "totalSpentLakhs": 12125,
+      "retentionDeductionLakhs": 0,
+      "salaryCapAvailableLakhs": 875,
+      "impliedSalaryCapLakhs": 13000
+    },
+    "KKR": {
+      "franchiseCode": "KKR",
+      "retainedCount": 17,
+      "overseasCount": 5,
+      "totalSpentLakhs": 8235,
+      "retentionDeductionLakhs": 600,
+      "salaryCapAvailableLakhs": 4165,
+      "impliedSalaryCapLakhs": 13000
+    },
+    "LSG": {
+      "franchiseCode": "LSG",
+      "retainedCount": 18,
+      "overseasCount": 5,
+      "totalSpentLakhs": 8255,
+      "retentionDeductionLakhs": 0,
+      "salaryCapAvailableLakhs": 4745,
+      "impliedSalaryCapLakhs": 13000
+    },
+    "MI": {
+      "franchiseCode": "MI",
+      "retainedCount": 16,
+      "overseasCount": 6,
+      "totalSpentLakhs": 9740,
+      "retentionDeductionLakhs": 0,
+      "salaryCapAvailableLakhs": 3260,
+      "impliedSalaryCapLakhs": 13000
+    },
+    "PBKS": {
+      "franchiseCode": "PBKS",
+      "retainedCount": 19,
+      "overseasCount": 6,
+      "totalSpentLakhs": 11140,
+      "retentionDeductionLakhs": 0,
+      "salaryCapAvailableLakhs": 1860,
+      "impliedSalaryCapLakhs": 13000
+    },
+    "RR": {
+      "franchiseCode": "RR",
+      "retainedCount": 19,
+      "overseasCount": 5,
+      "totalSpentLakhs": 10295,
+      "retentionDeductionLakhs": 0,
+      "salaryCapAvailableLakhs": 2705,
+      "impliedSalaryCapLakhs": 13000
+    },
+    "RCB": {
+      "franchiseCode": "RCB",
+      "retainedCount": 20,
+      "overseasCount": 7,
+      "totalSpentLakhs": 11585,
+      "retentionDeductionLakhs": 0,
+      "salaryCapAvailableLakhs": 1415,
+      "impliedSalaryCapLakhs": 13000
+    },
+    "SRH": {
+      "franchiseCode": "SRH",
+      "retainedCount": 18,
+      "overseasCount": 5,
+      "totalSpentLakhs": 8985,
+      "retentionDeductionLakhs": 0,
+      "salaryCapAvailableLakhs": 4015,
+      "impliedSalaryCapLakhs": 13000
+    }
+  }
+}
