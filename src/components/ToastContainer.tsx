@@ -10,7 +10,7 @@ export const ToastContainer: React.FC = () => {
 
   return (
     <div
-      className="fixed bottom-4 right-4 z-50 flex max-w-sm flex-col gap-2.5"
+      className="fixed top-16 left-3 right-3 sm:left-auto sm:top-auto sm:bottom-4 sm:right-4 z-50 flex sm:max-w-sm flex-col gap-2 pointer-events-none"
       aria-live="polite"
     >
       {toasts.map((t) => {
@@ -25,7 +25,7 @@ export const ToastContainer: React.FC = () => {
         return (
           <div
             key={t.id}
-            className={`flex items-center justify-between gap-3 border-[3px] border-black px-4 py-2.5 shadow-[4px_4px_0px_#000] font-display text-xs sm:text-sm font-bold ${bg}`}
+            className={`pointer-events-auto flex items-center justify-between gap-3 border-[3px] border-black px-3.5 py-2 shadow-[4px_4px_0px_#000] font-display text-xs sm:text-sm font-bold ${bg}`}
           >
             <span>{t.message}</span>
             <button

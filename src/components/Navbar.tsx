@@ -37,8 +37,8 @@ export const Navbar: React.FC = () => {
 
   return (
     <header className="sticky top-0 z-40 border-b-[3px] border-black bg-[var(--bg-secondary)]">
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3">
-        <Link to="/" className="no-underline">
+      <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-2.5 py-2 sm:gap-3 sm:px-4 sm:py-3">
+        <Link to="/" className="no-underline shrink-0">
           <BrandLogo />
         </Link>
 
@@ -79,14 +79,14 @@ export const Navbar: React.FC = () => {
         </nav>
 
         {/* Controls */}
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5 sm:gap-2">
           {/* Sound Toggle + Sliders */}
           <div className="relative flex items-center">
             <button
               type="button"
               onClick={toggleMute}
               title={soundPrefs.enabled ? 'Mute auction sounds' : 'Unmute auction sounds'}
-              className={`neo-btn inline-flex items-center gap-1.5 px-3 py-2 text-xs ${
+              className={`neo-btn inline-flex items-center gap-1.5 px-2 py-1.5 text-xs sm:px-3 sm:py-2 ${
                 soundPrefs.enabled
                   ? 'bg-[#00F5A0] text-black'
                   : 'bg-[#FF2E4C] text-white'
@@ -103,7 +103,7 @@ export const Navbar: React.FC = () => {
               type="button"
               onClick={() => setAudioOpen((v) => !v)}
               aria-label="Audio volume controls"
-              className="neo-btn ml-1 bg-[var(--bg-elevated)] p-2 text-[var(--text-primary)]"
+              className="neo-btn ml-1 bg-[var(--bg-elevated)] p-1.5 text-[var(--text-primary)] sm:p-2"
             >
               <SlidersHorizontal className="h-4 w-4" />
             </button>
@@ -152,7 +152,7 @@ export const Navbar: React.FC = () => {
             type="button"
             onClick={toggleTheme}
             aria-label="Toggle light and dark theme"
-            className="neo-btn inline-flex items-center gap-1.5 bg-[var(--bg-elevated)] px-3 py-2 text-xs text-[var(--text-primary)]"
+            className="neo-btn inline-flex items-center gap-1.5 bg-[var(--bg-elevated)] px-2 py-1.5 text-xs text-[var(--text-primary)] sm:px-3 sm:py-2"
           >
             {theme === 'dark' ? (
               <>
@@ -171,7 +171,7 @@ export const Navbar: React.FC = () => {
           <button
             type="button"
             onClick={() => setMobileMenuOpen((v) => !v)}
-            className="neo-btn bg-[#FFE600] p-2 text-black md:hidden"
+            className="neo-btn bg-[#FFE600] p-1.5 text-black md:hidden sm:p-2"
             aria-label="Toggle navigation menu"
           >
             {mobileMenuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}

@@ -5,6 +5,7 @@ import { getWsUrl } from '@/lib/api';
 import { soundEngine, type SoundPreferences } from '@/utils/soundEngine';
 
 export type ThemeMode = 'dark' | 'light';
+export type RoomTabId = 'stage' | 'squads' | 'history' | 'results';
 
 interface SavedRoomSession {
   participantId: string;
@@ -26,6 +27,9 @@ interface ArenaStore {
   soundPrefs: SoundPreferences;
   updateSoundPrefs: (patch: Partial<SoundPreferences>) => void;
   toggleMute: () => void;
+
+  roomActiveTab: RoomTabId;
+  setRoomActiveTab: (tab: RoomTabId) => void;
 
   snapshot: RoomStateSnapshot | null;
   participantId: string | null;
@@ -97,6 +101,9 @@ export const useArenaStore = create<ArenaStore>((set, get) => ({
     const updated = soundEngine.setPrefs({ enabled: !current.enabled });
     set({ soundPrefs: { ...updated } });
   },
+
+  roomActiveTab: 'stage',
+  setRoomActiveTab: (tab) => set({ roomActiveTab: tab }),
 
   snapshot: null,
   participantId: null,
