@@ -180,6 +180,11 @@ export const useArenaStore = create<ArenaStore>((set, get) => ({
     wsInstance = ws;
 
     ws.onopen = () => {
+      if (ws !== wsInstance) return;
+      if (pingTimer) {
+        clearInterval(pingTimer);
+        pingTimer = null;
+      }
       set({ wsStatus: 'connected', lastError: null });
       ws.send(
         JSON.stringify({
@@ -189,18 +194,22 @@ export const useArenaStore = create<ArenaStore>((set, get) => ({
         } satisfies ClientWsMessage)
       );
       pingTimer = setInterval(() => {
-        if (ws.readyState === WebSocket.OPEN) {
+        if (ws === wsInstance && ws.readyState === WebSocket.OPEN) {
           ws.send(JSON.stringify({ type: 'PING', clientTime: Date.now() } satisfies ClientWsMessage));
         }
       }, 10000);
     };
 
     ws.onmessage = (evt) => {
+      if (ws !== wsInstance) return;
       try {
         const msg = JSON.parse(evt.data) as ServerWsMessage;
         if (msg.type === 'PONG') {
-          const rttHalf = Math.floor((Date.now() - msg.clientTime) / 2);
-          set({ clockOffsetMs: msg.serverTime + rttHalf - Date.now() });
+          const rtt = Date.now() - msg.clientTime;
+          if (rtt >= 0 && rtt <= 3000) {
+            const rttHalf = Math.floor(rtt / 2);
+            set({ clockOffsetMs: msg.serverTime + rttHalf - Date.now() });
+          }
           return;
         }
         if (msg.type === 'STATE_SYNC') {
@@ -274,6 +283,7 @@ export const useArenaStore = create<ArenaStore>((set, get) => ({
     };
 
     ws.onclose = () => {
+      if (ws !== wsInstance) return;
       if (pingTimer) {
         clearInterval(pingTimer);
         pingTimer = null;
@@ -296,8 +306,14 @@ export const useArenaStore = create<ArenaStore>((set, get) => ({
   disconnectWs: () => {
     manualClose = true;
     activeRoomTarget = null;
-    if (reconnectTimer) clearTimeout(reconnectTimer);
-    if (pingTimer) clearInterval(pingTimer);
+    if (reconnectTimer) {
+      clearTimeout(reconnectTimer);
+      reconnectTimer = null;
+    }
+    if (pingTimer) {
+      clearInterval(pingTimer);
+      pingTimer = null;
+    }
     if (wsInstance) {
       try {
         wsInstance.close();
@@ -306,7 +322,7 @@ export const useArenaStore = create<ArenaStore>((set, get) => ({
       }
       wsInstance = null;
     }
-    set({ wsStatus: 'disconnected', snapshot: null });
+    set({ wsStatus: 'disconnected', snapshot: null, clockOffsetMs: 0 });
   },
 
   sendWs: (msg) => {

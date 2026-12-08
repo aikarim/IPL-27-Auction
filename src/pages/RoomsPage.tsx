@@ -253,7 +253,7 @@ export const RoomsPage: React.FC = () => {
                       required
                       minLength={2}
                       maxLength={30}
-                      placeholder="e.g. Irfan"
+                      placeholder="e.g. John Doe"
                       value={hostName}
                       onChange={(e) => setHostName(e.target.value)}
                       className="neo-input w-full text-sm"
@@ -551,7 +551,7 @@ export const RoomsPage: React.FC = () => {
                       required
                       minLength={2}
                       maxLength={30}
-                      placeholder="Enter your manager name"
+                      placeholder="e.g. John Doe"
                       value={joinName}
                       onChange={(e) => setJoinName(e.target.value)}
                       className="neo-input w-full text-sm"
@@ -606,7 +606,7 @@ export const RoomsPage: React.FC = () => {
                   </span>
                   <input
                     type="text"
-                    placeholder="Your display name..."
+                    placeholder="e.g. John Doe"
                     value={joinName}
                     onChange={(e) => setJoinName(e.target.value)}
                     className="neo-input w-full py-2 text-xs"

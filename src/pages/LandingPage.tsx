@@ -3,19 +3,13 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import {
   ArrowRight,
-  Award,
-  Database,
-  FileDown,
   Gavel,
-  Globe2,
   Layers,
   Radio,
   ShieldCheck,
   Sparkles,
-  Timer,
   Trophy,
   Users,
-  Volume2,
 } from 'lucide-react';
 import { IPL_FRANCHISES } from '@shared/franchises';
 import { formatCrores } from '@shared/money';
@@ -364,7 +358,7 @@ export const LandingPage: React.FC = () => {
       </section>
 
       {/* 10 IPL FRANCHISES SHOWCASE */}
-      <section className="border-b-[3px] border-black px-4 py-14">
+      <section className="px-4 py-14">
         <div className="mx-auto max-w-7xl">
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <div>
@@ -421,68 +415,6 @@ export const LandingPage: React.FC = () => {
                         </div>
                       </div>
                     )}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* FEATURES GRID */}
-      <section className="px-4 py-14">
-        <div className="mx-auto max-w-7xl">
-          <div className="mb-8">
-            <span className="neo-badge bg-[#00F5A0] px-2.5 py-1 text-xs text-black">
-              BUILT FOR COMPETITIVE PLAY
-            </span>
-            <h2 className="mt-3 font-poster text-4xl uppercase sm:text-5xl">ARENA FEATURES</h2>
-          </div>
-
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              {
-                icon: Timer,
-                title: 'Server-Synced Countdown',
-                desc: 'Authoritative UTC timer prevents clock skew, double purchases, and late-bid race conditions.',
-              },
-              {
-                icon: Volume2,
-                title: 'Broadcast Sound Engine',
-                desc: 'Synthesized gavel slams, outbid alerts, ticking countdowns, and volume sliders with instant mute.',
-              },
-              {
-                icon: Globe2,
-                title: 'Spectator Mode & Reconnect',
-                desc: 'Friends can spectate live rooms without claiming a team, and disconnected players resume cleanly.',
-              },
-              {
-                icon: Database,
-                title: 'JSON & CSV Data Importer',
-                desc: 'Inspect the 282-player IPL 2027 dataset or import custom auction & enrichment CSV/JSON files.',
-              },
-              {
-                icon: Award,
-                title: 'Accelerated Unsold Round',
-                desc: 'Bring back unsold or skipped players at the end of regular sets with full budget & squad validation.',
-              },
-              {
-                icon: FileDown,
-                title: 'PDF & CSV Squad Reports',
-                desc: 'Compare all 10 franchises post-auction and export formatted PDF summaries or raw CSV sheets.',
-              },
-            ].map((feat) => {
-              const Icon = feat.icon;
-              return (
-                <div key={feat.title} className="neo-card-sm flex items-start gap-4 p-5">
-                  <div className="shrink-0 border-2 border-black bg-[#FFE600] p-2.5 text-black shadow-[2px_2px_0px_#000]">
-                    <Icon className="h-5 w-5" />
-                  </div>
-                  <div>
-                    <h3 className="font-display text-base font-bold">{feat.title}</h3>
-                    <p className="mt-1 text-xs leading-relaxed text-[var(--text-muted)]">
-                      {feat.desc}
-                    </p>
                   </div>
                 </div>
               );

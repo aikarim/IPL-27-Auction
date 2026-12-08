@@ -74,33 +74,44 @@ export const AuctionStage: React.FC<AuctionStageProps> = ({
     }
   }, [rightTab, rightCollapsed, snapshot.messages.length, onChatOpened]);
 
+  // Immediately snap local clock whenever server deadline/state changes
+  useEffect(() => {
+    setNowMs(Date.now());
+  }, [snapshot.timerEndsAt, snapshot.serverTime, snapshot.phase]);
+
   // Smooth 100ms UI countdown synchronized with server clock offset
   useEffect(() => {
     const iv = setInterval(() => setNowMs(Date.now()), 100);
     return () => clearInterval(iv);
   }, []);
 
+  const totalSec = Math.max(5, snapshot.settings.timerDurationSec);
+  const maxDurationMs = totalSec * 1000;
   const serverNow = nowMs + clockOffsetMs;
-  const remainingMs =
+  const rawRemainingMs =
     snapshot.phase === 'paused'
       ? snapshot.pausedRemainingMs ?? 0
-      : snapshot.timerEndsAt
-        ? Math.max(0, snapshot.timerEndsAt - serverNow)
+      : snapshot.phase === 'bidding' && snapshot.timerEndsAt
+        ? snapshot.timerEndsAt - serverNow
         : 0;
+  const remainingMs = Math.max(0, Math.min(maxDurationMs, rawRemainingMs));
   const remainingSec = Math.ceil(remainingMs / 1000);
-  const totalSec = snapshot.settings.timerDurationSec;
   const timerPct =
     snapshot.phase === 'bidding' || snapshot.phase === 'paused'
-      ? Math.max(0, Math.min(100, (remainingMs / (totalSec * 1000)) * 100))
+      ? Math.max(0, Math.min(100, (remainingMs / maxDurationMs) * 100))
       : 0;
 
   // Countdown audio cues once per second
   useEffect(() => {
-    if (snapshot.phase !== 'bidding' || !snapshot.timerEndsAt) {
+    if (
+      snapshot.phase !== 'bidding' ||
+      !snapshot.timerEndsAt ||
+      remainingSec <= 0 ||
+      remainingSec > 10
+    ) {
       lastTickSecRef.current = null;
       return;
     }
-    if (remainingSec <= 0 || remainingSec > 10) return;
     if (lastTickSecRef.current !== remainingSec) {
       lastTickSecRef.current = remainingSec;
       if (remainingSec <= 5) soundEngine.playFinalWarning();

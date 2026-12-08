@@ -208,7 +208,7 @@ export const RoomPage: React.FC = () => {
                 required
                 minLength={2}
                 maxLength={30}
-                placeholder="Enter your name"
+                placeholder="e.g. John Doe"
                 value={joinName}
                 onChange={(e) => setJoinName(e.target.value)}
                 className="neo-input w-full text-sm"
